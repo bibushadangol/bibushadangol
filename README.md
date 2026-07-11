@@ -3,7 +3,7 @@ I am 22, studying BCS in IIMS university. Currently learning AI, Frontend in Flu
 
 
 ## 🌐 Socials:
-[(https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://https://www.instagram.com/_bii.blu/)
+[![instragram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://https://www.instagram.com/_bii.blu/)
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bibushadangol@gmail.com) 
 
 # 💻 Tech Stack:
